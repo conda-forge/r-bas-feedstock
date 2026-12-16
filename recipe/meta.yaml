@@ -3,7 +3,7 @@
 
 package:
   name: r-bas
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 718408dcd0955c41d6ce3d92cb93c41737b41893f01a3008b69b7e42e4e1e94e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
